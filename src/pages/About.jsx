@@ -32,7 +32,6 @@ import bgSkyline from "../assets/bg-skyline.png";
 import officeImage from "../assets/s2.jpg";
 
 import teamShivam from "../assets/team-shivam.jpeg";
-import teamRishi from "../assets/team-rishi.jpeg";
 import teamShashwat from "../assets/team-shashwat.jpeg";
 
 /* ---------------- Reusable fade-up wrapper ---------------- */
@@ -120,9 +119,19 @@ const impactStats = [
 ];
 
 const team = [
-  { name: "Shivam", role: "Founder & CEO", desc: "Visionary leader with a passion for innovation and building trusted marketplaces.", founder: true, photo: teamShivam },
-  { name: "Rishi", role: "Business Development Manager", desc: "Expert in partnerships and business growth. Driving our dealer network across India.", photo: teamRishi },
-  { name: "Shashwat", role: "Operations & Logistics Manager", desc: "Handles operations, dealer success and ensures smooth experience for all users.", photo: teamShashwat },
+  {
+    name: "Shivam",
+    role: "Founder & CEO",
+    desc: "Visionary leader with a passion for innovation and building trusted marketplaces.",
+    founder: true,
+    photo: teamShivam,
+  },
+  {
+    name: "Shashwat",
+    role: "Operations & Logistics Manager",
+    desc: "Handles operations, dealer success and ensures smooth experience for all users.",
+    photo: teamShashwat,
+  },
 ];
 
 /* ---------------- Small building blocks ---------------- */
